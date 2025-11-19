@@ -1,0 +1,14 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Directories
+Disallow: /api/
+Disallow: /admin/
+
+# Files
+Disallow: /README.md
+Disallow: /package.json
+
+# Sitemap
+Sitemap: https://lucas-sant3.github.io/GeoOutdoor-Web/sitemap.xml

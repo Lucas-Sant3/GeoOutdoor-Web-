@@ -1,0 +1,25 @@
+{
+  "name": "geo-outdoor-web",
+  "version": "1.0.0",
+  "homepage": "https://Lucas-Sant3.github.io/GeoOutdoor-Web",
+  "type": "module",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "bootstrap": "^5.3.0",
+    "react-bootstrap": "^2.8.0",
+    "react-router-dom": "^6.8.0",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^4.2.1"
+  },
+  "devDependencies": {
+    "gh-pages": "^5.0.0"
+  }
+}
